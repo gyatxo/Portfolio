@@ -8,7 +8,7 @@
       <li><a href="#" class="hover:text-gray-600">About</a></li>
       <li><a href="#" class="hover:text-gray-600">Skills</a></li>
       <li><a href="#" class="hover:text-gray-600">Experience</a></li>
-      <li><a href="#" class="hover:text-gray-600">Work</a></li>
+      <li><a href="#" class="hover:text-gray-600">Project</a></li>
       <li><a href="#" class="hover:text-gray-600">Contact</a></li>
     </ul>
     <div class="flex space-x-4">
