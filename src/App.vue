@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import Nav from './components/Nav.vue'
 import Home from './components/Home.vue'
+import About from './components/About.vue'
 </script>
 
 <template>
@@ -9,5 +10,6 @@ import Home from './components/Home.vue'
       <Nav />
       <Home />
     </main>
+    <About />
   </div>
 </template>
