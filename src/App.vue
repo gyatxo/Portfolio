@@ -4,9 +4,9 @@ import Home from './components/Home.vue'
 </script>
 
 <template>
-  <div class="min-h-screen bg-gray-100">
-    <Nav />
-    <main>
+  <div class="bg-gray-100">
+    <main class="min-h-dvh flex flex-col">
+      <Nav />
       <Home />
     </main>
   </div>

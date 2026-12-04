@@ -2,7 +2,7 @@
 </script>
 
 <template>
-  <section class="p-20 grid grid-cols-1 md:grid-cols-2 gap-4">
+  <section class="px-20 py-10  grid grid-cols-1 md:grid-cols-2">
     <div class="flex flex-col justify-center gap-4">
       <h2 class="text-2xl text-green-700 uppercase mb-4">Hello, I'm</h2>
       <h1 class="text-5xl font-bold mb-4">Urgen Gyatso Tamang</h1>
@@ -52,7 +52,7 @@
     </div>
   </section>
 
-  <div class="border-y border-gray-300 w-full px-20 py-4 grid grid-cols-1 md:grid-cols-4">
+  <div class="border-y border-gray-300 w-full px-20 py-4 grid grid-cols-1 md:grid-cols-4 mt-auto">
     <div>
       <h1 class="text-2xl text-green-700">4+</h1>
       <p class="text-xs text-gray-300">Years of Experience</p>
