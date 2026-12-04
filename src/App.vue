@@ -2,6 +2,8 @@
 import Nav from './components/Nav.vue'
 import Home from './components/Home.vue'
 import About from './components/About.vue'
+import Skills from './components/Skills.vue'
+
 </script>
 
 <template>
@@ -11,5 +13,6 @@ import About from './components/About.vue'
       <Home />
     </main>
     <About />
+    <Skills />
   </div>
 </template>
