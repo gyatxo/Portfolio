@@ -5,6 +5,7 @@ import About from './components/About.vue'
 import Skills from './components/Skills.vue'
 import Experience from './components/Experience.vue';
 import Project from './components/Project.vue';
+import Contact from './components/Contact.vue'
 
 </script>
 
@@ -18,5 +19,6 @@ import Project from './components/Project.vue';
     <Skills />
     <Experience />
     <Project />
+    <Contact />
   </div>
 </template>
