@@ -81,10 +81,10 @@ const skills = [
           </div>
           <div class="px-4 py-2 flex flex-wrap gap-2">
             <template v-for="(skill, index) in item.items" :key="index">
-              <div class="rounded-full border border-green-600 bg-green-200 text-green-600 px-2 py-1 w-fit" v-if="skill.status">
+              <div class="chip-green" v-if="skill.status">
                 {{ skill.title }}
               </div>
-              <div class="rounded-full bg-gray-300 text-gray-500 px-2 py-1 w-fit" v-else>
+              <div class="chip-solid" v-else>
                 {{ skill.title }}
               </div>
             </template>

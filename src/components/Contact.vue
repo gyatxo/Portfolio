@@ -9,10 +9,10 @@
     </h1>
     <p class="text-center w-2/3 text-gray-400 text-lg">Open to full-time, contract, or freelance work - drop me a line and I'll get bact to you.</p>
     <div class="mt-8">
-      <button class="bg-green-700 text-white px-8 py-4 rounded-full shadow-md hover:bg-green-600 transition">
+      <button class="btn px-7.5 py-4.5 text-base">
         ugyatso14@gmail.com
       </button>
-      <button class="px-8 py-4 rounded-full shadow-md border border-gray-300 transition ml-4">LinkedIn</button>
+      <button class="btn-ghost px-7.5 py-4.5 ml-4 text-base">LinkedIn</button>
     </div>
   </section>
   <div class="text-center text-gray-400 text-lg border-t border-gray-300 py-1 bg-gray-200">9813817522 &nbsp; - &nbsp; Kathmandu, Nepal</div>

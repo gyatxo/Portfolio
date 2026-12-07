@@ -12,7 +12,7 @@
       <li><a href="#" class="hover:text-gray-600">Contact</a></li>
     </ul>
     <div class="flex space-x-4">
-      <button class="border border-gray-300 text-gray-600 hover:bg-gray-300 hover:text-white py-2 px-4 rounded-full">
+      <button class="btn-ghost">
         Download CV
       </button>
     </div>

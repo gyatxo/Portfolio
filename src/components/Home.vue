@@ -13,19 +13,19 @@
         4+ years designing, building and shipping scalable products — from pixel-perfect interfaces to secure REST APIs, tested and deployed with CI/CD.
       </p>
       <div class="flex space-x-4 mb-4">
-        <button class="bg-green-700 text-white hover:bg-green-600 py-2 px-4 rounded-full">
+        <button class="btn">
           View my work
         </button>
-        <button class="border border-gray-300 text-gray-600 hover:bg-gray-300 hover:text-white py-2 px-4 rounded-full">
+        <button class="btn-ghost">
           Get in touch
         </button>
       </div>
       <h2 class="text-gray-400 text-sm mb-4 uppercase">Core stack</h2>
       <div class="flex space-x-4 text-xs mb-4">
-        <div class="bg-gray-300 text-gray-700 px-4 py-2 rounded-full">Vue.js</div>
-        <div class="bg-gray-300 text-gray-700 px-4 py-2 rounded-full">Ruby on Rails</div>
-        <div class="bg-gray-300 text-gray-700 px-4 py-2 rounded-full">TypeScript</div>
-        <div class="bg-gray-300 text-gray-700 px-4 py-2 rounded-full">MySQL</div>
+        <div class="chip">Vue.js</div>
+        <div class="chip">Ruby on Rails</div>
+        <div class="chip">TypeScript</div>
+        <div class="chip">MySQL</div>
       </div>
       <p class="text-gray-400 text-xs mb-4">Kathmandu, Nepal - Remote with US-based teams</p>
     </div>
