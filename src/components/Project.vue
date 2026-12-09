@@ -68,9 +68,9 @@ const skills = [
       <span class="text-gray-400">See my favourite works</span>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-      <div class="card bg-gray-200 rounded-lg shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
+      <div class="card bg-primary rounded-lg shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
         <div>
-          <div class="w-full h-60 bg-gray-300 p-4 rounded-t-lg">
+          <div class="w-full h-60 bg-ghost p-4 rounded-t-lg">
             Image Placeholder
           </div>
           <div class="px-4 pt-2 card-title font-bold">

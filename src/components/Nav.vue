@@ -2,9 +2,9 @@
 </script>
 
 <template>
-  <nav class="text-black px-30 py-4 flex justify-between items-center border-b border-gray-300">
+  <nav class="text-black px-30 py-4 flex justify-between items-center border-b border-ghost">
     <div class="text-xl font-bold">Urgen Gyatso</div>
-    <ul class="flex space-x-6 text-gray-400">
+    <ul class="flex space-x-6 text-lg text-gray">
       <li><a href="#" class="hover:text-gray-600">About</a></li>
       <li><a href="#" class="hover:text-gray-600">Skills</a></li>
       <li><a href="#" class="hover:text-gray-600">Experience</a></li>

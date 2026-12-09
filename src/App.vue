@@ -10,7 +10,7 @@ import Contact from './components/Contact.vue'
 </script>
 
 <template>
-  <div class="bg-gray-100">
+  <div class="bg-primary">
     <main class="min-h-dvh flex flex-col">
       <Nav />
       <Home />
