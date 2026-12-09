@@ -12,6 +12,8 @@
 
   /* 2. Font Token (sets Inter as font-sans and default body font) */
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+  --font-jet: "JetBrains Mono", monospace;
 }
 
 @layer base {

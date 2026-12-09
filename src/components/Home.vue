@@ -4,8 +4,8 @@
 <template>
   <section class="px-30 py-10  grid grid-cols-1 md:grid-cols-2">
     <div class="flex flex-col justify-center gap-4">
-      <h2 class="text-2xl text-green-700 uppercase mb-4">Hello, I'm</h2>
-      <h1 class="text-5xl font-bold mb-4">Urgen Gyatso Tamang</h1>
+      <h2 class="text-2xl text-green-700 uppercase mb-4 font-jet">Hello, I'm</h2>
+      <h1 class="text-5xl font-bold mb-4 font-space">Urgen Gyatso Tamang</h1>
       <p class="text-gray-700 mb-4">
         Full-stack developer crafting fast, maintainable web apps with Vue.js and Ruby on Rails.
       </p>
@@ -20,14 +20,14 @@
           Get in touch
         </button>
       </div>
-      <h2 class="text-gray-400 text-sm mb-4 uppercase">Core stack</h2>
-      <div class="flex space-x-4 text-xs mb-4">
+      <h2 class="text-gray-400 text-sm mb-4 uppercase font-jet">Core stack</h2>
+      <div class="flex space-x-4 text-xs mb-4 font-jet">
         <div class="chip">Vue.js</div>
         <div class="chip">Ruby on Rails</div>
         <div class="chip">TypeScript</div>
         <div class="chip">MySQL</div>
       </div>
-      <p class="text-gray-400 text-xs mb-4">Kathmandu, Nepal - Remote with US-based teams</p>
+      <p class="text-gray-400 text-xs mb-4 font-jet">Kathmandu, Nepal - Remote with US-based teams</p>
     </div>
 
     <div class="flex items-center justify-end">
@@ -37,15 +37,15 @@
           Open to new opportunities.
         </div>
         <div class="flex justify-between items-center">
-          <div class="text-gray-400 text-xs">Role</div>
+          <div class="text-gray-400 text-xs font-jet">Role</div>
           <div class="text-gray-600 text-xs">Mid-level Developer</div>
         </div>
         <div class="flex justify-between items-center">
-          <div class="text-gray-400 text-xs">Stack</div>
+          <div class="text-gray-400 text-xs font-jet">Stack</div>
           <div class="text-gray-600 text-xs">Vue.js, Ruby on Rails</div>
         </div>
         <div class="flex justify-between items-center">
-          <div class="text-gray-400 text-xs">Timezone</div>
+          <div class="text-gray-400 text-xs font-jet">Timezone</div>
           <div class="text-gray-600 text-xs">NPT (UTC+5:45)</div>
         </div>
       </div>
@@ -54,20 +54,20 @@
 
   <div class="border-y border-gray-300 w-full px-30 py-4 grid grid-cols-1 md:grid-cols-4 mt-auto">
     <div>
-      <h1 class="text-2xl text-green-700">4+</h1>
+      <h1 class="text-2xl text-green-700 font-space">4+</h1>
       <p class="text-xs text-gray-300">Years of Experience</p>
     </div>
     <div class="border-x border-gray-300 pl-4">
-      <h1 class="text-2xl">4</h1>
+      <h1 class="text-2xl font-space">4</h1>
       <p class="text-xs text-gray-300">Teams across Nepal & the US</p>
     </div>
     <div class="border-r border-gray-300 pl-4">
-      <h1 class="text-2xl text-green-700">Vue - Rails</h1>
-      <p class="text-xs text-gray-300">Core full-stack toolkit</p>
+      <h1 class="text-2xl text-green-700 font-space">Vue - Rails</h1>
+      <p class="text-xs text-gray-300 font-jet">Core full-stack toolkit</p>
     </div>
     <div class="pl-4">
-      <h1>iOS & Android</h1>
-      <p class="text-xs text-gray-300">Apps packages & released</p>
+      <h1 class="font-space">iOS & Android</h1>
+      <p class="text-xs text-gray-300 font-jet">Apps packages & released</p>
     </div>
 
   </div>

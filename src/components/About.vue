@@ -25,8 +25,8 @@ const points = [
 </script>
 <template>
   <section id="about" class="p-30">
-    <h2 class="text-xl text-green-700 uppercase mb-2">About Me</h2>
-    <p class="leading-relaxed text-3xl text-bold text-black mb-14">
+    <h2 class="text-xl text-green-700 uppercase mb-2 font-jet">About Me</h2>
+    <p class="leading-relaxed text-3xl text-bold text-black mb-14 font-space">
       Building products people enjoy using — and teams enjoy maintaining.
     </p>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-14">
@@ -45,7 +45,7 @@ const points = [
       </div>
       <div class="flex flex-col gap-2">
         <div class="card p-2 border border-gray-200 rounded-lg bg-white flex gap-4" v-for="point in points" :key="point.number">
-          <span class="text-green-700">{{ point.number }}</span>
+          <span class="text-green-700 font-jet">{{ point.number }}</span>
           <div class="flex flex-col gap-1">
             <p class="text-xs">{{ point.title }}</p>
             <p class="text-xs text-gray-400">{{ point.description }}</p>
