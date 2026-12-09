@@ -61,11 +61,11 @@ const skills = [
 <template>
   <section id="skills" class="p-30 bg-white">
     <div class="mb-14 gap-2">
-      <h2 class="text-xl text-green-700 uppercase font-jet">Projects</h2>
-      <p class="leading-relaxed text-4xl text-bold text-black font-space">
+      <h2 class="text-sm text-green-700 uppercase font-jet">Projects</h2>
+      <p class="leading-relaxed text-5xl text-bold text-black font-space">
         A collection of my work, from early experiments to production-ready systems.
       </p>
-      <span class="text-gray-400 font-jet">See my favourite works</span>
+      <span class="text-gray-400 font-jet text-xs">See my favourite works</span>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
       <div class="card bg-primary rounded-lg shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
@@ -73,13 +73,13 @@ const skills = [
           <div class="w-full h-60 bg-ghost p-4 rounded-t-lg">
             Image Placeholder
           </div>
-          <div class="px-4 pt-2 card-title font-bold font-space">
+          <div class="px-4 pt-2 card-title font-bold font-space text-xl">
             {{ item.title }}
           </div>
-          <div class="px-4 py-2 card-text text-gray-400 mb-2">
+          <div class="px-4 py-2 card-text text-gray-400 mb-2 text-sm">
             {{ item.description }}
           </div>
-          <div class="px-4 py-2 flex flex-wrap gap-2 font-jet">
+          <div class="px-4 py-2 flex flex-wrap gap-2 font-jet text-xs">
             <template v-for="(skill, index) in item.items" :key="index">
               <div class="chip-green" v-if="skill.status">
                 {{ skill.title }}
@@ -90,7 +90,7 @@ const skills = [
             </template>
           </div>
         </div>
-        <div class="text-green-600 cursor-pointer mx-4 my-4 hover:text-green-800">View Project -></div>
+        <div class="text-green-600 cursor-pointer mx-4 my-4 hover:text-green-800 text-sm">View Project -></div>
       </div>
     </div>
   </section>

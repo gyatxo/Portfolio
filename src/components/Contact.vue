@@ -3,7 +3,7 @@
 
 <template>
   <section id="contact" class="min-h-dvh p-30 w-3/5 mx-auto flex flex-col items-center justify-center gap-8">
-    <h2 class="text-xl text-green-700 uppercase mb-2 font-jet">Contact</h2>
+    <h2 class="text-sm text-green-700 uppercase mb-2 font-jet">Contact</h2>
     <h1 class="text-6xl text-center text-bold text-black mb-14 font-space">
       Lets build something great together.
     </h1>

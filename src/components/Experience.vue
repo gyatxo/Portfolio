@@ -46,34 +46,34 @@ const experience = [
 
 <template>
   <section id="experience" class="p-30">
-    <h2 class="text-xl text-green-700 uppercase mb-2 font-jet">Experience</h2>
-    <p class="leading-relaxed text-3xl text-bold text-black mb-14 font-space">
+    <h2 class="text-sm text-green-700 uppercase mb-2 font-jet">Experience</h2>
+    <p class="leading-relaxed text-5xl text-bold text-black mb-14 font-space">
       Building products people enjoy using and teams enjoy maintaining.
     </p>
     <div class="flex w-full gap-4 border-t border-gray-300 py-10" v-for="item in experience">
-        <div class="w-1/4">
+        <div class="w-1/4 text-sm">
           <h1 class="font-jet">{{ item.date }}</h1>
           <span>{{ item.location }}</span>
         </div>
         <div class="w-3/4">
-          <h1 class="mb-2 font-space font-bold">
+          <h1 class="mb-2 font-space font-bold text-2xl">
             {{ item.title }} <br/>
-            <span class="text-green-700">{{ item.company }}</span>
+            <span class="text-green-700 text-base">{{ item.company }}</span>
           </h1>
-          <ul class="list-disc list-inside space-y-1">
+          <ul class="list-disc list-inside space-y-1 text-sm">
             <li v-for="responsibility in item.responsibilities">{{ responsibility }}</li>
           </ul>
         </div>    
     </div>    
     <div class="flex w-full gap-4 border-t border-gray-300 py-10">
-        <div class="w-1/4">
+        <div class="w-1/4 text-sm">
           <h1 class="font-jet">Graduated 2021</h1>
           <span>Kathmandu, Nepal</span>
         </div>
         <div class="w-3/4">
-          <h1 class="mb-2 font-space font-bold">
+          <h1 class="mb-2 font-space font-bold text-2xl">
             Bachelor in Computer Application (BCA) <br/>
-            <span class="text-green-700">Kantipur City College</span>
+            <span class="text-green-700 text-base">Kantipur City College</span>
           </h1>
         </div>    
     </div>

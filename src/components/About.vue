@@ -25,11 +25,11 @@ const points = [
 </script>
 <template>
   <section id="about" class="p-30">
-    <h2 class="text-xl text-green-700 uppercase mb-2 font-jet">About Me</h2>
-    <p class="leading-relaxed text-3xl text-bold text-black mb-14 font-space">
+    <h2 class="text-sm text-green-700 uppercase mb-2 font-jet">About Me</h2>
+    <p class="leading-relaxed text-5xl text-bold text-black mb-14 font-space">
       Building products people enjoy using — and teams enjoy maintaining.
     </p>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-14">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-14 text-lg">
       <div>
         <h1 class="mb-8">
           I’m a full-stack developer based in Kathmandu with 4+ years of experience 
