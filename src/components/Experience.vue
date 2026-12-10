@@ -45,7 +45,7 @@ const experience = [
 </script>
 
 <template>
-  <section id="experience" class="p-30">
+  <section id="experience" class="px-30 py-15 min-h-dvh">
     <h2 class="text-sm text-brand uppercase mb-2 font-jet">Experience</h2>
     <p class="text-5xl text-bold mb-14 font-space">
       Building products people enjoy using and teams enjoy maintaining.

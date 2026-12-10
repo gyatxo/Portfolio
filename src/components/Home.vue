@@ -14,12 +14,12 @@
         4+ years designing, building and shipping scalable products — from pixel-perfect interfaces to secure REST APIs, tested and deployed with CI/CD.
       </p>
       <div class="flex space-x-4">
-        <button class="btn">
+        <a href="#project" class="btn inline-flex items-center">
           View my work
-        </button>
-        <button class="btn-ghost">
+        </a>
+        <a href="#contact" class="btn-ghost inline-flex items-center">
           Get in touch
-        </button>
+        </a>
       </div>
       <div>
         <h2 class="text-gray text-sm uppercase font-jet mb-1">Core stack</h2>

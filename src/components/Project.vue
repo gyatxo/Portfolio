@@ -63,7 +63,7 @@ const skills = [
 </script>
 
 <template>
-  <section id="skills" class="p-30 bg-white">
+  <section id="project" class="px-30 py-15 min-h-dvh bg-white">
     <div class="mb-14 flex flex-col gap-4">
       <h2 class="text-sm text-brand uppercase font-jet">Projects</h2>
       <p class="text-5xl text-bold font-space">
