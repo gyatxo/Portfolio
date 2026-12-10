@@ -166,11 +166,11 @@ const skills = [
       <span class="text-gray text-xs font-jet">Core strengths</span>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      <div class="card bg-primary p-6 rounded-2xl" v-for="(item, index) in skills" :key="index">
-        <div class="card-title font-space text-2xl">
+      <div class="bg-primary p-6 rounded-2xl" v-for="(item, index) in skills" :key="index">
+        <div class="font-space text-2xl">
           {{ item.title }}
         </div>
-        <div class="card-text text-gray mb-2 text-sm">
+        <div class="text-gray mb-2 text-sm">
           {{ item.description }}
         </div>
         <div class="flex flex-wrap gap-2 font-jet text-xs">

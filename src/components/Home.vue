@@ -14,10 +14,10 @@
         4+ years designing, building and shipping scalable products — from pixel-perfect interfaces to secure REST APIs, tested and deployed with CI/CD.
       </p>
       <div class="flex space-x-4">
-        <a href="#project" class="btn inline-flex items-center">
+        <a type="button" href="#project" class="btn inline-flex items-center">
           View my work
         </a>
-        <a href="#contact" class="btn-ghost inline-flex items-center">
+        <a type="button" href="#contact" class="btn-ghost inline-flex items-center">
           Get in touch
         </a>
       </div>
@@ -34,7 +34,7 @@
     </div>
 
     <div class="flex items-center justify-end">
-      <div class="card w-100 p-4 border border-ghost bg-white rounded-3xl flex flex-col gap-2">
+      <div class="w-100 p-4 border border-ghost bg-white rounded-3xl flex flex-col gap-2">
         <div class="h-75">
           <!-- <img :src="profileImg" alt="Profile" class="w-full h-full object-cover rounded-2xl"> -->
         </div>
@@ -72,7 +72,7 @@
     </div>
     <div class="pl-4 py-8">
       <h1 class="text-4xl font-space">iOS + Android</h1>
-      <p class="text-xs text-gray font-jet">Apps packages & released</p>
+      <p class="text-xs text-gray font-jet">Apps packaged & released</p>
     </div>
 
   </div>

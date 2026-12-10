@@ -47,10 +47,10 @@ const experience = [
 <template>
   <section id="experience" class="px-30 py-15 min-h-dvh">
     <h2 class="text-sm text-brand uppercase mb-2 font-jet">Experience</h2>
-    <p class="text-5xl text-bold mb-14 font-space">
+    <p class="text-5xl font-bold mb-14 font-space">
       Building products people enjoy using and teams enjoy maintaining.
     </p>
-    <div class="flex w-full gap-4 border-t border-ghost py-10" v-for="item in experience">
+    <div class="flex w-full gap-4 border-t border-ghost py-10" v-for="item in experience" :key="item.date">
         <div class="w-1/4 text-sm">
           <h1 class="font-jet">{{ item.date }}</h1>
           <span>{{ item.location }}</span>
@@ -61,7 +61,7 @@ const experience = [
             <span class="text-brand text-base">{{ item.company }}</span>
           </h1>
           <ul class="list-disc list-inside space-y-1 text-sm">
-            <li v-for="responsibility in item.responsibilities">{{ responsibility }}</li>
+            <li v-for="(responsibility, index) in item.responsibilities" :key="index">{{ responsibility }}</li>
           </ul>
         </div>    
     </div>    

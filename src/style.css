@@ -28,17 +28,6 @@
     @apply px-6.5 py-4 rounded-full font-sans text-sm font-medium cursor-pointer text-white bg-brand hover:bg-brand-dark ;
   }
 
-  /* Primary solid variant */
-  .btn-primary {
-    @apply bg-neutral-900 text-white hover:bg-neutral-800 active:scale-[0.98];
-  }
-
-  /* Secondary / Outline variant */
-  .btn-outline {
-    @apply border border-neutral-300 bg-transparent text-neutral-900 
-            hover:bg-neutral-100 active:scale-[0.98];
-  }
-
   /* Ghost / Minimal variant */
   .btn-ghost {
     @apply px-6.5 py-4 rounded-full font-sans text-sm font-medium cursor-pointer bg-transparent border border-ghost hover:bg-gray hover:text-white active:scale-[0.98];
@@ -60,8 +49,4 @@
 
 body {
   font-family: 'Inter', sans-serif;
-}
-
-.green-text {
-  color: #0B8A5F;
 }

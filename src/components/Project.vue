@@ -66,21 +66,21 @@ const skills = [
   <section id="project" class="px-30 py-15 min-h-dvh bg-white">
     <div class="mb-14 flex flex-col gap-4">
       <h2 class="text-sm text-brand uppercase font-jet">Projects</h2>
-      <p class="text-5xl text-bold font-space">
+      <p class="text-5xl font-bold font-space">
         A collection of my work, from early experiments to production-ready systems.
       </p>
       <span class="text-gray font-jet text-xs">See my favourite works</span>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      <div class="card bg-primary rounded-3xl shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
+      <div class="bg-primary rounded-3xl shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
         <div>
           <div class="w-full h-60 bg-ghost rounded-t-lg">
             <!-- <img :src="item.img" alt="Profile" class="w-full h-full object-cover rounded-t-lg"> -->
           </div>
-          <div class="px-4 pt-2 card-title font-bold font-space text-xl">
+          <div class="px-4 pt-2 font-bold font-space text-xl">
             {{ item.title }}
           </div>
-          <div class="px-4 py-2 card-text text-gray mb-2 text-sm">
+          <div class="px-4 py-2 text-gray mb-2 text-sm">
             {{ item.description }}
           </div>
           <div class="px-4 py-2 flex flex-wrap gap-2 font-jet text-xs">

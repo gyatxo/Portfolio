@@ -5,11 +5,11 @@
   <nav class="text-black px-30 py-2 flex justify-between items-center border-b border-ghost">
     <div class="text-xl font-bold font-space">Urgen Gyatso</div>
     <ul class="flex space-x-6 text-sm text-gray font-jet">
-      <li><a href="#about" class="hover:text-gray-700">About</a></li>
-      <li><a href="#skills" class="hover:text-gray-700">Skills</a></li>
-      <li><a href="#experience" class="hover:text-gray-700">Experience</a></li>
-      <li><a href="#project" class="hover:text-gray-700">Project</a></li>
-      <li><a href="#contact" class="hover:text-gray-700">Contact</a></li>
+      <li><a type="button" href="#about" class="hover:text-gray-700">About</a></li>
+      <li><a type="button" href="#skills" class="hover:text-gray-700">Skills</a></li>
+      <li><a type="button" href="#experience" class="hover:text-gray-700">Experience</a></li>
+      <li><a type="button" href="#project" class="hover:text-gray-700">Project</a></li>
+      <li><a type="button" href="#contact" class="hover:text-gray-700">Contact</a></li>
     </ul>
     <div class="flex space-x-4">
       <button class="btn-ghost">
