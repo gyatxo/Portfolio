@@ -1,9 +1,11 @@
 <script setup lang="ts">
+import projectImg from "/src/assets/project.png"
 
 const skills = [
   {
     title: "Project One - Full-stack web app",
     description: "A short line on the problem you solved and the outcome. Replace with a real project from Aruna Software.",
+    img: projectImg,
     items: [
       {
         title: "Vue 3",
@@ -22,6 +24,7 @@ const skills = [
   {
     title: "Project Two - Mobile & web app",
     description: "Highlight a ViaSoft project shipped on web, Android and iOS, and your role in it.",
+    img: projectImg,
     items: [
       {
         title: "Vue 3",
@@ -40,6 +43,7 @@ const skills = [
   {
     title: "Project Three - E-Commerce Platform",
     description: "Highlight a ViaSoft e-commerce project with full-stack features, your tech contributions, and the business impact.",
+    img: projectImg,
     items: [
       {
         title: "React",
@@ -70,8 +74,8 @@ const skills = [
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
       <div class="card bg-primary rounded-3xl shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
         <div>
-          <div class="w-full h-60 bg-ghost p-4 rounded-t-lg">
-            Image Placeholder
+          <div class="w-full h-60 bg-ghost rounded-t-lg">
+            <img :src="item.img" alt="Profile" class="w-full h-full object-cover rounded-t-lg">
           </div>
           <div class="px-4 pt-2 card-title font-bold font-space text-xl">
             {{ item.title }}

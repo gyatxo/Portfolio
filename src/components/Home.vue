@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import profileImg from "/src/assets/profile.jpg";
+// import profileImg from "/src/assets/profile.jpg";
 </script>
 
 <template>
@@ -36,7 +36,7 @@ import profileImg from "/src/assets/profile.jpg";
     <div class="flex items-center justify-end">
       <div class="card w-100 p-4 border border-gray-300 bg-white rounded-3xl flex flex-col gap-2">
         <div class="h-75">
-          <img :src="profileImg" alt="Profile" class="w-full h-full object-cover rounded-2xl">
+          <!-- <img :src="profileImg" alt="Profile" class="w-full h-full object-cover rounded-2xl"> -->
         </div>
         <div class="text-gray-600 text-sm border-b border-gray-300 w-full py-2.5">
           Open to new opportunities.
