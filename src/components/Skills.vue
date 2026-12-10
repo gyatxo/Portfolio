@@ -159,18 +159,18 @@ const skills = [
 <template>
   <section id="skills" class="px-30 bg-white py-15 min-h-dvh">
     <div class="mb-14 flex flex-col gap-4 w-3/4">
-      <h2 class="text-sm text-green-700 uppercase font-jet">Skills</h2>
-      <p class="text-5xl text-bold text-black font-space">
+      <h2 class="text-sm text-brand uppercase font-jet">Skills</h2>
+      <p class="text-5xl font-space">
         A full-stack toolkit, from interface to database to deploy.
       </p>
-      <span class="text-gray-400 text-xs font-jet">Core strengths</span>
+      <span class="text-gray text-xs font-jet">Core strengths</span>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
       <div class="card bg-primary p-6 rounded-2xl" v-for="(item, index) in skills" :key="index">
         <div class="card-title font-space text-2xl">
           {{ item.title }}
         </div>
-        <div class="card-text text-gray-400 mb-2 text-sm">
+        <div class="card-text text-gray mb-2 text-sm">
           {{ item.description }}
         </div>
         <div class="flex flex-wrap gap-2 font-jet text-xs">

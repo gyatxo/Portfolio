@@ -64,12 +64,12 @@ const skills = [
 
 <template>
   <section id="skills" class="p-30 bg-white">
-    <div class="mb-14 gap-2">
-      <h2 class="text-sm text-green-700 uppercase font-jet">Projects</h2>
-      <p class="leading-relaxed text-5xl text-bold text-black font-space">
+    <div class="mb-14 flex flex-col gap-4">
+      <h2 class="text-sm text-brand uppercase font-jet">Projects</h2>
+      <p class="text-5xl text-bold font-space">
         A collection of my work, from early experiments to production-ready systems.
       </p>
-      <span class="text-gray-400 font-jet text-xs">See my favourite works</span>
+      <span class="text-gray font-jet text-xs">See my favourite works</span>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
       <div class="card bg-primary rounded-3xl shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
@@ -80,7 +80,7 @@ const skills = [
           <div class="px-4 pt-2 card-title font-bold font-space text-xl">
             {{ item.title }}
           </div>
-          <div class="px-4 py-2 card-text text-gray-400 mb-2 text-sm">
+          <div class="px-4 py-2 card-text text-gray mb-2 text-sm">
             {{ item.description }}
           </div>
           <div class="px-4 py-2 flex flex-wrap gap-2 font-jet text-xs">
