@@ -15,5 +15,5 @@
       <button class="btn-ghost px-7.5 py-4.5 ml-4 text-base">LinkedIn</button>
     </div>
   </section>
-  <div class="text-center text-gray-400 text-lg border-t border-gray-300 py-1 bg-gray-200 font-jet">9813817522 &nbsp; - &nbsp; Kathmandu, Nepal</div>
+  <div class="text-center text-gray-400 text-lg border-t border-gray-300 py-1 font-jet">9813817522 &nbsp; - &nbsp; Kathmandu, Nepal</div>
 </template>
