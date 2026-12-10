@@ -75,7 +75,7 @@ const skills = [
       <div class="card bg-primary rounded-3xl shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
         <div>
           <div class="w-full h-60 bg-ghost rounded-t-lg">
-            <img :src="item.img" alt="Profile" class="w-full h-full object-cover rounded-t-lg">
+            <!-- <img :src="item.img" alt="Profile" class="w-full h-full object-cover rounded-t-lg"> -->
           </div>
           <div class="px-4 pt-2 card-title font-bold font-space text-xl">
             {{ item.title }}
