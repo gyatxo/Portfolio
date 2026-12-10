@@ -24,7 +24,7 @@ const points = [
 ]
 </script>
 <template>
-  <section id="about" class="p-30">
+  <section id="about" class="px-30 py-15 min-h-dvh">
     <h2 class="text-sm text-green-700 uppercase mb-2 font-jet">About Me</h2>
     <p class="leading-relaxed text-5xl text-bold text-black mb-14 font-space">
       Building products people enjoy using — and teams enjoy maintaining.
@@ -43,8 +43,8 @@ const points = [
           code reviews. I’m always keen to embrace new technologies and improve how we build.
         </h1>
       </div>
-      <div class="flex flex-col gap-2">
-        <div class="card p-2 border border-gray-200 rounded-lg bg-white flex gap-4" v-for="point in points" :key="point.number">
+      <div class="flex flex-col gap-4.5">
+        <div class="card p-4.5 border border-gray-200 rounded-2xl bg-white flex gap-4" v-for="point in points" :key="point.number">
           <span class="text-green-700 font-jet">{{ point.number }}</span>
           <div class="flex flex-col gap-1">
             <p class="text-xs">{{ point.title }}</p>

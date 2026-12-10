@@ -157,16 +157,16 @@ const skills = [
 </script>
 
 <template>
-  <section id="skills" class="p-30 bg-white">
-    <div class="mb-14 gap-2">
+  <section id="skills" class="px-30 bg-white py-15 min-h-dvh">
+    <div class="mb-14 flex flex-col gap-4 w-3/4">
       <h2 class="text-sm text-green-700 uppercase font-jet">Skills</h2>
-      <p class="leading-relaxed text-5xl text-bold text-black font-space">
+      <p class="text-5xl text-bold text-black font-space">
         A full-stack toolkit, from interface to database to deploy.
       </p>
       <span class="text-gray-400 text-xs font-jet">Core strengths</span>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div class="card bg-primary p-4 rounded-md " v-for="(item, index) in skills" :key="index">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div class="card bg-primary p-6 rounded-2xl" v-for="(item, index) in skills" :key="index">
         <div class="card-title font-space text-2xl">
           {{ item.title }}
         </div>
