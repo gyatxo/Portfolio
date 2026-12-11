@@ -24,9 +24,9 @@ const points = [
 ]
 </script>
 <template>
-  <section id="about" class="px-30 py-15 min-h-dvh">
+  <section id="about" class="px-6 md:px-12 lg:px-30 py-15 min-h-dvh">
     <h2 class="text-sm text-brand uppercase mb-2 font-jet">About Me</h2>
-    <p class="text-5xl font-bold mb-14 font-space">
+    <p class="text-xl md:text-5xl font-bold mb-14 font-space">
       Building products people enjoy using — and teams enjoy maintaining.
     </p>
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 text-lg">

@@ -63,18 +63,18 @@ const skills = [
 </script>
 
 <template>
-  <section id="project" class="px-30 py-15 min-h-dvh bg-white">
+  <section id="project" class="px-6 md:px-12 lg:px-30 py-15 min-h-dvh bg-white">
     <div class="mb-14 flex flex-col gap-4">
       <h2 class="text-sm text-brand uppercase font-jet">Projects</h2>
-      <p class="text-5xl font-bold font-space">
+      <p class="text-xl md:text-5xl font-bold font-space">
         A collection of my work, from early experiments to production-ready systems.
       </p>
       <span class="text-gray font-jet text-xs">See my favourite works</span>
     </div>
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
       <div class="bg-primary rounded-3xl shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
-        <div class="flex lg:flex-col">
-          <div class="w-58 lg:w-full lg:h-60 bg-ghost rounded-s-3xl lg:rounded-s-none lg:rounded-t-3xl">
+        <div class="flex flex-col md:flex-row lg:flex-col">
+          <div class="w-full h-58 md:w-58 md:h-full lg:w-full lg:h-60 bg-ghost rounded-s-none rounded-t-3xl  md:rounded-s-3xl lg:rounded-s-none lg:rounded-t-3xl">
             <!-- <img :src="item.img" alt="Profile" class="w-full h-full object-cover rounded-t-lg"> -->
           </div>
           <div class="flex-1 min-w-0">

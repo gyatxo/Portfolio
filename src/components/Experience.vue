@@ -45,17 +45,17 @@ const experience = [
 </script>
 
 <template>
-  <section id="experience" class="px-30 py-15 min-h-dvh">
+  <section id="experience" class="px-6 md:px-12 lg:px-30 py-15 min-h-dvh">
     <h2 class="text-sm text-brand uppercase mb-2 font-jet">Experience</h2>
-    <p class="text-5xl font-bold mb-14 font-space">
+    <p class="text-xl md:text-5xl font-bold mb-14 font-space">
       Building products people enjoy using and teams enjoy maintaining.
     </p>
-    <div class="flex w-full gap-4 border-t border-ghost py-10" v-for="item in experience" :key="item.date">
-        <div class="w-1/4 text-sm">
+    <div class="flex flex-col md:flex-row w-full gap-4 border-t border-ghost py-10" v-for="item in experience" :key="item.date">
+        <div class="w-full md:w-1/4 text-sm">
           <h1 class="font-jet">{{ item.date }}</h1>
           <span>{{ item.location }}</span>
         </div>
-        <div class="w-3/4">
+        <div class="w-full md:w-3/4">
           <h1 class="mb-2 font-space font-bold text-2xl">
             {{ item.title }} <br/>
             <span class="text-brand text-base">{{ item.company }}</span>
@@ -65,12 +65,12 @@ const experience = [
           </ul>
         </div>    
     </div>    
-    <div class="flex w-full gap-4 border-t border-ghost py-10">
-        <div class="w-1/4 text-sm">
+    <div class="flex flex-col md:flex-row w-full gap-4 border-t border-ghost py-10">
+        <div class="w-full md:w-1/4 text-sm">
           <h1 class="font-jet">Graduated 2021</h1>
           <span>Kathmandu, Nepal</span>
         </div>
-        <div class="w-3/4">
+        <div class="w-full md:w-3/4">
           <h1 class="mb-2 font-space font-bold text-2xl">
             Bachelor in Computer Application (BCA) <br/>
             <span class="text-brand text-base">Kantipur City College</span>

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-// import profileImg from "/src/assets/profile.jpg";
+import profileImg from "/src/assets/profile.jpg";
 </script>
 
 <template>
-  <section class="px-30 py-10  grid grid-cols-1 lg:grid-cols-2">
+  <section class="px-6 md:px-12 lg:px-30 py-10  grid grid-cols-1 lg:grid-cols-2">
     <div class="flex flex-col justify-center gap-4">
       <h2 class="text-sm text-green-700 uppercase font-jet">Hello, I'm</h2>
       <h1 class="text-6xl font-bold font-space">Urgen Gyatso Tamang</h1>
@@ -23,7 +23,7 @@
       </div>
       <div>
         <h2 class="text-gray text-sm uppercase font-jet mb-1">Core stack</h2>
-        <div class="flex space-x-4 text-xs font-jet">
+        <div class="flex flex-wrap gap-2 text-xs font-jet">
           <div class="chip">Vue.js</div>
           <div class="chip">Ruby on Rails</div>
           <div class="chip">TypeScript</div>
@@ -34,11 +34,11 @@
     </div>
 
     <div class="flex  lg:items-center lg:justify-end my-10 lg:my-0 justify-center">
-      <div class="w-full lg:w-100 p-4 border border-ghost bg-white rounded-3xl flex lg:flex-col gap-2">
-        <div class="w-48 h-48 bg-ghost lg:w-full lg:h-75 shrink-0">
+      <div class="w-full lg:w-100 p-0 md:p-4 border border-ghost bg-white rounded-3xl flex lg:flex-col gap-0 md:gap-2">
+        <div class="w-full h-60 md:w-48 md:h-48 bg-ghost lg:w-full lg:h-75 shrink-0 rounded-2xl">
           <!-- <img :src="profileImg" alt="Profile" class="w-full h-full object-cover rounded-2xl"> -->
         </div>
-        <div class="self-center flex flex-col gap-3 flex-1 min-w-0 lg:w-full">
+        <div class="self-center hidden md:flex flex-col gap-3 flex-1 min-w-0 lg:w-full">
           <div class="text-sm border-b border-ghost w-full py-2.5">
             Open to new opportunities.
           </div>
@@ -59,21 +59,21 @@
     </div>
   </section>
 
-  <div class="border-y border-ghost w-full px-30 grid grid-cols-1 md:grid-cols-4 mt-auto">
-    <div class="py-8">
-      <h1 class="text-4xl text-brand font-space">4+</h1>
+  <div class="border-y border-ghost w-full px-6 md:px-12 lg:px-30 grid grid-cols-2 md:grid-cols-4 mt-auto">
+    <div class="py-8 border-b border-ghost md:border-b-0">
+      <h1 class="text-lg md:text-4xl text-brand font-space">4+</h1>
       <p class="text-xs text-gray">Years of Experience</p>
     </div>
-    <div class="border-x border-ghost p-4 py-8">
-      <h1 class="text-4xl font-space">4</h1>
+    <div class="border-l border-b md:border-b-0 md:border-r border-ghost px-4 py-8">
+      <h1 class="text-lg md:text-4xl font-space">4</h1>
       <p class="text-xs text-gray">Teams across Nepal & the US</p>
     </div>
-    <div class="border-r border-ghost pl-4 py-8">
-      <h1 class="text-4xl text-brand font-space">Vue - Rails</h1>
+    <div class="pl-0 md:pl-4 py-8">
+      <h1 class="text-lg md:text-4xl text-brand font-space">Vue - Rails</h1>
       <p class="text-xs text-gray font-jet">Core full-stack toolkit</p>
     </div>
-    <div class="pl-4 py-8">
-      <h1 class="text-4xl font-space">iOS + Android</h1>
+    <div class="border-l border-ghost pl-4 py-8">
+      <h1 class="text-lg md:text-4xl font-space">iOS + Android</h1>
       <p class="text-xs text-gray font-jet">Apps packaged & released</p>
     </div>
 

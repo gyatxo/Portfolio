@@ -157,10 +157,10 @@ const skills = [
 </script>
 
 <template>
-  <section id="skills" class="px-30 bg-white py-15 min-h-dvh">
+  <section id="skills" class="px-6 md:px-12 lg:px-30 bg-white py-15 min-h-dvh">
     <div class="mb-14 flex flex-col gap-4 w-3/4">
       <h2 class="text-sm text-brand uppercase font-jet">Skills</h2>
-      <p class="text-5xl font-space">
+      <p class="text-xl md:text-5xl font-bold font-space">
         A full-stack toolkit, from interface to database to deploy.
       </p>
       <span class="text-gray text-xs font-jet">Core strengths</span>
