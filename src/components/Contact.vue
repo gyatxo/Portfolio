@@ -9,10 +9,18 @@
     </h1>
     <p class="text-center w-2/3 text-gray text-lg">Open to full-time, contract, or freelance work - drop me a line and I'll get back to you.</p>
     <div class="mt-8">
-      <button class="btn px-7.5 py-4.5 text-base">
+      <a class="btn px-7.5 py-4.5 text-base"
+        href="mailto:ugyatso14@gmail.com"
+      >
         ugyatso14@gmail.com
-      </button>
-      <button class="btn-ghost px-7.5 py-4.5 ml-4 text-base">LinkedIn</button>
+      </a>
+      <a class="btn-ghost px-7.5 py-4.5 ml-4 text-base"
+        href="https://www.linkedin.com/in/urgen-gyatso-673391176"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
     </div>
   </section>
   <div class="text-center text-gray text-lg border-t border-ghost py-1 font-jet">9813817522 &nbsp; - &nbsp; Kathmandu, Nepal</div>

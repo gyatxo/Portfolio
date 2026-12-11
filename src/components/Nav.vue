@@ -12,9 +12,13 @@
       <li><a type="button" href="#contact" class="hover:text-gray-700">Contact</a></li>
     </ul>
     <div class="flex space-x-4">
-      <button class="btn-ghost">
+      <a class="btn-ghost"
+        href="/UrgenGyatsoTamangCV.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Download CV
-      </button>
+      </a>
     </div>
   </nav>
 </template>
