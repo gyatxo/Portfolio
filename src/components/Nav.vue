@@ -17,7 +17,7 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        Download CV
+        <span class="hidden lg:inline">Download</span> CV
       </a>
     </div>
   </nav>

@@ -29,7 +29,7 @@ const points = [
     <p class="text-5xl font-bold mb-14 font-space">
       Building products people enjoy using — and teams enjoy maintaining.
     </p>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-14 text-lg">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 text-lg">
       <div>
         <h1 class="mb-8">
           I’m a full-stack developer based in Kathmandu with 4+ years of experience 
@@ -43,7 +43,7 @@ const points = [
           code reviews. I’m always keen to embrace new technologies and improve how we build.
         </h1>
       </div>
-      <div class="flex flex-col gap-4.5">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-4.5">
         <div class="p-4.5 border border-ghost rounded-2xl bg-white flex gap-4" v-for="point in points" :key="point.number">
           <span class="text-brand font-jet">{{ point.number }}</span>
           <div class="flex flex-col gap-1">

@@ -71,30 +71,32 @@ const skills = [
       </p>
       <span class="text-gray font-jet text-xs">See my favourite works</span>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
       <div class="bg-primary rounded-3xl shadow-sm flex flex-col justify-between" v-for="(item, index) in skills" :key="index">
-        <div>
-          <div class="w-full h-60 bg-ghost rounded-t-lg">
+        <div class="flex lg:flex-col">
+          <div class="w-58 lg:w-full lg:h-60 bg-ghost rounded-s-3xl lg:rounded-s-none lg:rounded-t-3xl">
             <!-- <img :src="item.img" alt="Profile" class="w-full h-full object-cover rounded-t-lg"> -->
           </div>
-          <div class="px-4 pt-2 font-bold font-space text-xl">
-            {{ item.title }}
-          </div>
-          <div class="px-4 py-2 text-gray mb-2 text-sm">
-            {{ item.description }}
-          </div>
-          <div class="px-4 py-2 flex flex-wrap gap-2 font-jet text-xs">
-            <template v-for="(skill, index) in item.items" :key="index">
-              <div class="chip-green" v-if="skill.status">
-                {{ skill.title }}
-              </div>
-              <div class="chip-solid" v-else>
-                {{ skill.title }}
-              </div>
-            </template>
+          <div class="flex-1 min-w-0">
+            <div class="px-4 pt-2 font-bold font-space text-xl">
+              {{ item.title }}
+            </div>
+            <div class="px-4 py-2 text-gray mb-2 text-sm">
+              {{ item.description }}
+            </div>
+            <div class="px-4 py-2 flex flex-wrap gap-2 font-jet text-xs">
+              <template v-for="(skill, index) in item.items" :key="index">
+                <div class="chip-green" v-if="skill.status">
+                  {{ skill.title }}
+                </div>
+                <div class="chip-solid" v-else>
+                  {{ skill.title }}
+                </div>
+              </template>
+            </div>
+            <div class="text-brand cursor-pointer mx-4 my-4 hover:text-brand-dark text-sm">View Project -></div>
           </div>
         </div>
-        <div class="text-brand cursor-pointer mx-4 my-4 hover:text-brand-dark text-sm">View Project -></div>
       </div>
     </div>
   </section>

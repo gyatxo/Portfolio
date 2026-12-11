@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  <section class="px-30 py-10  grid grid-cols-1 md:grid-cols-2">
+  <section class="px-30 py-10  grid grid-cols-1 lg:grid-cols-2">
     <div class="flex flex-col justify-center gap-4">
       <h2 class="text-sm text-green-700 uppercase font-jet">Hello, I'm</h2>
       <h1 class="text-6xl font-bold font-space">Urgen Gyatso Tamang</h1>
@@ -33,25 +33,27 @@
       <p class="text-gray text-xs font-jet">Kathmandu, Nepal - Remote with US-based teams</p>
     </div>
 
-    <div class="flex items-center justify-end">
-      <div class="w-100 p-4 border border-ghost bg-white rounded-3xl flex flex-col gap-2">
-        <div class="h-75">
+    <div class="flex  lg:items-center lg:justify-end my-10 lg:my-0 justify-center">
+      <div class="w-full lg:w-100 p-4 border border-ghost bg-white rounded-3xl flex lg:flex-col gap-2">
+        <div class="w-48 h-48 bg-ghost lg:w-full lg:h-75 shrink-0">
           <!-- <img :src="profileImg" alt="Profile" class="w-full h-full object-cover rounded-2xl"> -->
         </div>
-        <div class="text-sm border-b border-ghost w-full py-2.5">
-          Open to new opportunities.
-        </div>
-        <div class="flex justify-between items-center">
-          <div class="text-gray text-xs font-jet">Role</div>
-          <div class="text-xs">Mid-level Developer</div>
-        </div>
-        <div class="flex justify-between items-center">
-          <div class="text-gray text-xs font-jet">Stack</div>
-          <div class="text-xs">Vue.js, Ruby on Rails</div>
-        </div>
-        <div class="flex justify-between items-center">
-          <div class="text-gray text-xs font-jet">Timezone</div>
-          <div class="text-xs">NPT (UTC+5:45)</div>
+        <div class="self-center flex flex-col gap-3 flex-1 min-w-0 lg:w-full">
+          <div class="text-sm border-b border-ghost w-full py-2.5">
+            Open to new opportunities.
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="text-gray text-xs font-jet">Role</div>
+            <div class="text-xs">Mid-level Developer</div>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="text-gray text-xs font-jet">Stack</div>
+            <div class="text-xs">Vue.js, Ruby on Rails</div>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="text-gray text-xs font-jet">Timezone</div>
+            <div class="text-xs">NPT (UTC+5:45)</div>
+          </div>
         </div>
       </div>
     </div>

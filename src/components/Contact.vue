@@ -2,7 +2,7 @@
 </script>
 
 <template>
-  <section id="contact" class="min-h-dvh p-30 w-3/5 mx-auto flex flex-col items-center justify-center gap-8">
+  <section id="contact" class="min-h-dvh p-30 w-full lg:w-3/5 mx-auto flex flex-col items-center justify-center gap-8">
     <h2 class="text-sm text-brand uppercase mb-2 font-jet">Contact</h2>
     <h1 class="text-6xl text-center font-bold mb-14 font-space">
       Let's build something great together.
